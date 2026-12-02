@@ -1,0 +1,24 @@
+HOW TO PLAY
+===========
+
+EASY WAY
+  1. Extract the whole zip into a folder (right-click > Extract All).
+  2. Open that folder and double-click PLAY.bat.
+     DOSBox opens and the game starts by itself.
+
+BY HAND (inside DOSBox)
+  mount c "C:\the folder you extracted to"
+  c:
+  mario
+
+  If the game feels slow, press Ctrl+F12 a few times.
+
+CONTROLS
+  Up / Down + Enter   choose START GAME or EXIT
+  Left / Right        move           Left Shift   run
+  Space               jump (hold for a higher jump)
+  P                   pause          Esc          back to title
+
+DO NOT assemble inside DOSBox with the old lab NASM (0.98). It crashes on a
+file this size. MARIO.COM is already built. If you change the code, double-
+click build.bat in Windows to rebuild it.
